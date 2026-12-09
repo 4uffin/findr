@@ -2,7 +2,7 @@
   "metadata": {
     "version": "1.0",
     "created_at": "2026-05-09T02:03:00.739105",
-    "last_updated": "2026-12-08T09:08:51.651051"
+    "last_updated": "2026-12-09T08:37:08.350425"
   },
   "crawl_sessions": [
     {
@@ -2930,22 +2930,31 @@
       "duration_seconds": 120,
       "ended_at": "2026-12-08T09:08:51.651032",
       "success_rate": 75.0
+    },
+    {
+      "id": "session_20261209_083708",
+      "started_at": "2026-12-09T08:37:08.350361",
+      "pages_indexed": 3,
+      "failed_count": 1,
+      "domains_crawled": {
+        "example.com": 2,
+        "github.com": 1,
+        "broken.com": 1
+      },
+      "duration_seconds": 120,
+      "ended_at": "2026-12-09T08:37:08.350407",
+      "success_rate": 75.0
     }
   ],
-  "total_pages_indexed": 627,
-  "total_crawl_time_seconds": 25080,
+  "total_pages_indexed": 630,
+  "total_crawl_time_seconds": 25200,
   "unique_domains": {
-    "example.com": 418,
-    "github.com": 209,
-    "broken.com": 209
+    "example.com": 420,
+    "github.com": 210,
+    "broken.com": 210
   },
   "success_rate": 75.0,
   "failed_urls": [
-    {
-      "url": "https://broken.com/page",
-      "error": "Timeout error",
-      "timestamp": "2026-08-28T07:45:27.682435"
-    },
     {
       "url": "https://broken.com/page",
       "error": "Timeout error",
@@ -3440,135 +3449,140 @@
       "url": "https://broken.com/page",
       "error": "Timeout error",
       "timestamp": "2026-12-08T09:08:51.651023"
+    },
+    {
+      "url": "https://broken.com/page",
+      "error": "Timeout error",
+      "timestamp": "2026-12-09T08:37:08.350397"
     }
   ],
   "largest_domains": [
     {
       "domain": "example.com",
-      "count": 418
+      "count": 420
     },
     {
       "domain": "github.com",
-      "count": 209
+      "count": 210
     },
     {
       "domain": "broken.com",
-      "count": 209
+      "count": 210
     }
   ],
   "index_file_stats": {
     "total_shards": 27,
-    "total_entries": 2225,
+    "total_entries": 2232,
     "shard_breakdown": {
       "k.json": {
-        "entries": 14,
-        "file_size_bytes": 4590
+        "entries": 20,
+        "file_size_bytes": 8406
       },
       "g.json": {
-        "entries": 92,
-        "file_size_bytes": 31191
+        "entries": 97,
+        "file_size_bytes": 35236
       },
       "p.json": {
-        "entries": 114,
-        "file_size_bytes": 41568
+        "entries": 107,
+        "file_size_bytes": 41942
       },
       "m.json": {
-        "entries": 109,
-        "file_size_bytes": 40825
+        "entries": 112,
+        "file_size_bytes": 44506
       },
       "a.json": {
-        "entries": 136,
-        "file_size_bytes": 52178
+        "entries": 144,
+        "file_size_bytes": 56444
       },
       "h.json": {
-        "entries": 106,
-        "file_size_bytes": 36557
+        "entries": 101,
+        "file_size_bytes": 36861
       },
       "f.json": {
-        "entries": 105,
-        "file_size_bytes": 41067
+        "entries": 101,
+        "file_size_bytes": 40908
       },
       "d.json": {
-        "entries": 113,
-        "file_size_bytes": 43035
+        "entries": 108,
+        "file_size_bytes": 42202
       },
       "z.json": {
-        "entries": 3,
-        "file_size_bytes": 950
+        "entries": 5,
+        "file_size_bytes": 1476
       },
       "t.json": {
-        "entries": 149,
-        "file_size_bytes": 55253
+        "entries": 135,
+        "file_size_bytes": 52198
       },
       "b.json": {
-        "entries": 105,
-        "file_size_bytes": 42655
+        "entries": 100,
+        "file_size_bytes": 40999
       },
       "y.json": {
-        "entries": 31,
-        "file_size_bytes": 11447
+        "entries": 26,
+        "file_size_bytes": 10196
       },
       "r.json": {
-        "entries": 88,
-        "file_size_bytes": 35745
+        "entries": 89,
+        "file_size_bytes": 36775
       },
       "q.json": {
-        "entries": 28,
-        "file_size_bytes": 12118
+        "entries": 29,
+        "file_size_bytes": 12730
       },
       "n.json": {
-        "entries": 85,
-        "file_size_bytes": 32350
+        "entries": 96,
+        "file_size_bytes": 35883
       },
       "u.json": {
-        "entries": 31,
-        "file_size_bytes": 13640
+        "entries": 36,
+        "file_size_bytes": 15927
       },
       "s.json": {
-        "entries": 185,
-        "file_size_bytes": 71325
+        "entries": 183,
+        "file_size_bytes": 71185
       },
       "e.json": {
-        "entries": 91,
-        "file_size_bytes": 36678
+        "entries": 83,
+        "file_size_bytes": 33388
       },
       "c.json": {
-        "entries": 168,
-        "file_size_bytes": 62363
+        "entries": 180,
+        "file_size_bytes": 69540
       },
       "l.json": {
-        "entries": 96,
-        "file_size_bytes": 36741
+        "entries": 108,
+        "file_size_bytes": 40929
       },
       "v.json": {
-        "entries": 34,
-        "file_size_bytes": 13984
+        "entries": 25,
+        "file_size_bytes": 10610
       },
       "x.json": {
-        "entries": 3,
-        "file_size_bytes": 1191
+        "entries": 4,
+        "file_size_bytes": 1700
       },
       "others.json": {
-        "entries": 82,
-        "file_size_bytes": 35075
+        "entries": 77,
+        "file_size_bytes": 34456
       },
       "o.json": {
-        "entries": 70,
-        "file_size_bytes": 28882
+        "entries": 66,
+        "file_size_bytes": 27376
       },
       "i.json": {
-        "entries": 82,
-        "file_size_bytes": 32048
+        "entries": 85,
+        "file_size_bytes": 34739
       },
       "w.json": {
-        "entries": 88,
-        "file_size_bytes": 35860
+        "entries": 97,
+        "file_size_bytes": 40238
       },
       "j.json": {
-        "entries": 17,
-        "file_size_bytes": 5913
+        "entries": 18,
+        "file_size_bytes": 7729
       }
     },
-    "analyzed_at": "2026-12-08T09:08:51.657461"
+    "analyzed_at": "2026-12-09T08:37:08.356567"
   }
 }
