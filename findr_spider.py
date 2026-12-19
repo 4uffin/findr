@@ -42,7 +42,8 @@ class FindrSpider:
                 if res.status_code != 200: continue
                 
                 soup = BeautifulSoup(res.text, 'html.parser')
-                title = soup.title.string.strip() if soup.title else url
+                title = (soup.title.string or "").strip() if soup.title else ""
+                if not title: title = url
                 
                 # Extract meta description for the search snippet
                 desc = ""
@@ -83,7 +84,8 @@ class FindrSpider:
 
         for item in self.index:
             # Associate item with shards based on the first letter of title and keywords
-            chars = set(item['title'][0].lower())
+            title = (item.get('title') or '').strip()
+            chars = set(title[0].lower()) if title else {'others'}
             for kw in item['keywords']: 
                 if kw: chars.add(kw[0])
             
